@@ -14,6 +14,7 @@ Personal professional website for Bjoern Oest Hansen, served at https://bjoernoe
 - `sitemap.xml`: Sitemap for search engines
 - `assets/og-image.png`: 1200×630 social link preview image
 - `assets/favicon.svg`, `assets/favicon.png`: Site icon
+- `assets/projects/`: Images for the Projects section
 - `CNAME`: Custom domain
 
 ## Custom domain
