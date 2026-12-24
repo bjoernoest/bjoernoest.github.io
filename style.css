@@ -531,6 +531,26 @@ h1 {
   gap: 36px 32px;
 }
 
+/* A drawing carries its own background and follows the colour scheme, so it
+   gets no white plate behind it the way a screenshot does. */
+.feature-image.is-diagram {
+  background: none;
+}
+
+.project-figure {
+  display: block;
+  margin: 2px 0 16px;
+  overflow: hidden;
+  border: 1px solid var(--rule);
+  border-radius: 3px;
+}
+
+.project-figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
 .project-links {
   display: flex;
   flex-wrap: wrap;

@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="520" viewBox="0 0 760 520" role="img" aria-labelledby="t">
+<title id="t">A Cypher query turning into an interactive Cytoscape.js network</title>
+<style>
+.bg{fill:#f6f4ef}
+.panel{fill:#fffdf8}
+.ink{fill:#16181d}
+.muted{fill:#5d6370}
+.teal{fill:#00938a}
+.amber{fill:#c2621a}
+.blue{fill:#2a5fae}
+.red{fill:#a93226}
+.s-rule{stroke:#d9d4c8}
+.s-faint{stroke:#9aa0a8}
+.s-teal{stroke:#00938a}
+.s-amber{stroke:#c2621a}
+.s-blue{stroke:#2a5fae}
+.s-red{stroke:#a93226}
+.f-faint{fill:#9aa0a8}
+.on-fill{fill:#f6f4ef}
+@media (prefers-color-scheme: dark){
+.bg{fill:#12151b}
+.panel{fill:#181c23}
+.ink{fill:#ecebe6}
+.muted{fill:#9ba1ac}
+.teal{fill:#2fa497}
+.amber{fill:#cf7c33}
+.blue{fill:#6f9ae0}
+.red{fill:#d85f54}
+.s-rule{stroke:#2c313a}
+.s-faint{stroke:#79808c}
+.s-teal{stroke:#2fa497}
+.s-amber{stroke:#cf7c33}
+.s-blue{stroke:#6f9ae0}
+.s-red{stroke:#d85f54}
+.f-faint{fill:#79808c}
+.on-fill{fill:#12151b}
+}
+</style>
+<rect class="bg" width="760" height="520" />
+<text x="56" y="78" class="ink" font-family="'Iowan Old Style', Charter, 'Sitka Text', Cambria, Georgia, serif" font-size="44" font-weight="700">Query in.</text>
+<text x="56" y="128" class="teal" font-family="'Iowan Old Style', Charter, 'Sitka Text', Cambria, Georgia, serif" font-size="44" font-weight="700">Graph out.</text>
+<rect x="56" y="176" width="648" height="72" rx="12" class="panel s-rule" stroke-width="2"/>
+<text x="84" y="222" class="ink" font-family="ui-monospace, 'SF Mono', 'Cascadia Mono', 'Roboto Mono', Menlo, Consolas, monospace" font-size="28" font-weight="500">MATCH (a)-[r]-&gt;(b) RETURN *</text>
+<path d="M 380 262 l 0 44 m -13 -13 l 13 13 l 13 -13" fill="none" class="s-faint" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="502" y1="394" x2="453" y2="416" class="s-faint" stroke-width="1.8" opacity="0.85"/>
+<line x1="453" y1="416" x2="390" y2="440" class="s-faint" stroke-width="1.8" opacity="0.85"/>
+<line x1="390" y1="440" x2="322" y2="418" class="s-faint" stroke-width="1.8" opacity="0.85"/>
+<line x1="322" y1="418" x2="249" y2="402" class="s-faint" stroke-width="1.8" opacity="0.85"/>
+<line x1="249" y1="402" x2="255" y2="370" class="s-faint" stroke-width="1.8" opacity="0.85"/>
+<line x1="255" y1="370" x2="311" y2="350" class="s-faint" stroke-width="1.8" opacity="0.85"/>
+<line x1="311" y1="350" x2="371" y2="328" class="s-faint" stroke-width="1.8" opacity="0.85"/>
+<line x1="371" y1="328" x2="437" y2="347" class="s-faint" stroke-width="1.8" opacity="0.85"/>
+<line x1="437" y1="347" x2="504" y2="363" class="s-faint" stroke-width="1.8" opacity="0.85"/>
+<line x1="504" y1="363" x2="502" y2="394" class="s-faint" stroke-width="1.8" opacity="0.85"/>
+<line x1="502" y1="394" x2="255" y2="370" class="s-faint" stroke-width="1.8" opacity="0.85"/>
+<line x1="390" y1="440" x2="371" y2="328" class="s-faint" stroke-width="1.8" opacity="0.85"/>
+<line x1="453" y1="416" x2="311" y2="350" class="s-faint" stroke-width="1.8" opacity="0.85"/>
+<line x1="322" y1="418" x2="437" y2="347" class="s-faint" stroke-width="1.8" opacity="0.85"/>
+<circle cx="502" cy="394" r="13" class="blue"/>
+<circle cx="453" cy="416" r="13" class="teal"/>
+<circle cx="390" cy="440" r="13" class="teal"/>
+<circle cx="322" cy="418" r="13" class="blue"/>
+<circle cx="249" cy="402" r="13" class="teal"/>
+<circle cx="255" cy="370" r="13" class="teal"/>
+<circle cx="311" cy="350" r="13" class="blue"/>
+<circle cx="371" cy="328" r="13" class="teal"/>
+<circle cx="437" cy="347" r="13" class="teal"/>
+<circle cx="504" cy="363" r="13" class="blue"/>
+<text x="56" y="490" class="muted" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="25">Neo4j, or a database running in the page.</text>
+</svg>

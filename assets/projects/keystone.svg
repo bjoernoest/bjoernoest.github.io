@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="520" viewBox="0 0 760 520" role="img" aria-labelledby="t">
+<title id="t">Five citations whose paths all end at a single source: one independent line of support, not five</title>
+<style>
+.bg{fill:#f6f4ef}
+.panel{fill:#fffdf8}
+.ink{fill:#16181d}
+.muted{fill:#5d6370}
+.teal{fill:#00938a}
+.amber{fill:#c2621a}
+.blue{fill:#2a5fae}
+.red{fill:#a93226}
+.s-rule{stroke:#d9d4c8}
+.s-faint{stroke:#9aa0a8}
+.s-teal{stroke:#00938a}
+.s-amber{stroke:#c2621a}
+.s-blue{stroke:#2a5fae}
+.s-red{stroke:#a93226}
+.f-faint{fill:#9aa0a8}
+.on-fill{fill:#f6f4ef}
+@media (prefers-color-scheme: dark){
+.bg{fill:#12151b}
+.panel{fill:#181c23}
+.ink{fill:#ecebe6}
+.muted{fill:#9ba1ac}
+.teal{fill:#2fa497}
+.amber{fill:#cf7c33}
+.blue{fill:#6f9ae0}
+.red{fill:#d85f54}
+.s-rule{stroke:#2c313a}
+.s-faint{stroke:#79808c}
+.s-teal{stroke:#2fa497}
+.s-amber{stroke:#cf7c33}
+.s-blue{stroke:#6f9ae0}
+.s-red{stroke:#d85f54}
+.f-faint{fill:#79808c}
+.on-fill{fill:#12151b}
+}
+</style>
+<rect class="bg" width="760" height="520" />
+<text x="56" y="78" class="ink" font-family="'Iowan Old Style', Charter, 'Sitka Text', Cambria, Georgia, serif" font-size="44" font-weight="700">Five citations.</text>
+<text x="56" y="128" class="red" font-family="'Iowan Old Style', Charter, 'Sitka Text', Cambria, Georgia, serif" font-size="44" font-weight="700">One source.</text>
+<line x1="174" y1="300" x2="310" y2="196" class="s-faint" stroke-width="2" stroke-linecap="round" opacity="0.9"/>
+<line x1="350" y1="196" x2="562" y2="300" class="s-red" stroke-width="2.6" stroke-linecap="round" opacity="0.8"/>
+<line x1="174" y1="300" x2="310" y2="248" class="s-faint" stroke-width="2" stroke-linecap="round" opacity="0.9"/>
+<line x1="350" y1="248" x2="562" y2="300" class="s-red" stroke-width="2.6" stroke-linecap="round" opacity="0.8"/>
+<line x1="174" y1="300" x2="310" y2="300" class="s-faint" stroke-width="2" stroke-linecap="round" opacity="0.9"/>
+<line x1="350" y1="300" x2="562" y2="300" class="s-red" stroke-width="2.6" stroke-linecap="round" opacity="0.8"/>
+<line x1="174" y1="300" x2="310" y2="352" class="s-faint" stroke-width="2" stroke-linecap="round" opacity="0.9"/>
+<line x1="350" y1="352" x2="562" y2="300" class="s-red" stroke-width="2.6" stroke-linecap="round" opacity="0.8"/>
+<line x1="174" y1="300" x2="310" y2="404" class="s-faint" stroke-width="2" stroke-linecap="round" opacity="0.9"/>
+<line x1="350" y1="404" x2="562" y2="300" class="s-red" stroke-width="2.6" stroke-linecap="round" opacity="0.8"/>
+<rect x="64" y="270" width="112" height="60" rx="13" class="teal"/>
+<text x="120" y="310" class="on-fill" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="25" font-weight="600" text-anchor="middle">claim</text>
+<circle cx="330" cy="196" r="20" class="panel s-faint" stroke-width="2.4"/>
+<circle cx="330" cy="248" r="20" class="panel s-faint" stroke-width="2.4"/>
+<circle cx="330" cy="300" r="20" class="panel s-faint" stroke-width="2.4"/>
+<circle cx="330" cy="352" r="20" class="panel s-faint" stroke-width="2.4"/>
+<circle cx="330" cy="404" r="20" class="panel s-faint" stroke-width="2.4"/>
+<circle cx="600" cy="300" r="38" class="red"/>
+<text x="56" y="474" class="muted" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="27">Independent support: 1, not 5.</text>
+</svg>

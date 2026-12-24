@@ -276,20 +276,39 @@
             </div>
           </article>
 
+
+          <article class="feature">
+            <a class="feature-image is-diagram" href="https://bjoernoest.dk/gnninspect/">
+              <img src="assets/projects/gnninspect.svg" width="940" height="750" loading="lazy" alt="A prediction whose explanation puts 65% of its weight on one neighbour, while removing every edge it names leaves the prediction unchanged" />
+            </a>
+            <div>
+              <p class="pillar-tag">Explainable graph ML</p>
+              <h3>gnninspect</h3>
+              <p>Packages a prediction, its explanation and the checks on it into one queryable file, so a reader can ask what a score rested on. In the Cora demo, 11 of 24 predictions turn out to rest on edges the model does not actually need.</p>
+              <p class="project-links">
+                <a class="link-out" href="https://bjoernoest.dk/gnninspect/">Try the demo</a>
+                <a class="link-out" href="https://github.com/bjoernoest/gnninspect">Code</a>
+              </p>
+            </div>
+          </article>
+
           <ul class="achievements projects">
             <li>
+              <a class="project-figure" href="https://github.com/bjoernoest/keystone"><img src="assets/projects/keystone.svg" width="760" height="520" loading="lazy" alt="Five citations whose paths all end at one source, counted as one independent line of support" /></a>
               <p class="pillar-tag">Trustworthy AI agents</p>
               <h3>Keystone</h3>
               <p>Tells an AI agent when the evidence behind a claim is thinner than it looks: five citations can all trace back to one source. It counts the independent lines of support and holds the agent back until weak claims are checked. Built for the Relate by Neo4j Hackathon.</p>
               <p class="project-links"><a class="link-out" href="https://github.com/bjoernoest/keystone">Code</a></p>
             </li>
             <li>
+              <a class="project-figure" href="https://github.com/bjoernoest/cypher2cytoscape"><img src="assets/projects/cypher2cytoscape.svg" width="760" height="520" loading="lazy" alt="A Cypher query turning into an interactive network" /></a>
               <p class="pillar-tag">Graph tooling</p>
               <h3>cypher2cytoscape</h3>
               <p>Draws graph database query results as an interactive network in one call, from Neo4j or from Relate running in the browser.</p>
               <p class="project-links"><a class="link-out" href="https://github.com/bjoernoest/cypher2cytoscape">Code</a></p>
             </li>
             <li>
+              <a class="project-figure" href="https://github.com/bjoernoest/neo4j-to-pyg"><img src="assets/projects/neo4j-to-pyg.svg" width="760" height="520" loading="lazy" alt="A Neo4j graph becoming index tensors, assigned so a re-run reproduces them" /></a>
               <p class="pillar-tag">Graph machine learning</p>
               <h3>neo4j-to-pyg</h3>
               <p>Exports a Neo4j graph as a versioned snapshot ready for graph neural networks in PyTorch Geometric, so a model run can be reproduced and its predictions traced back to real nodes.</p>

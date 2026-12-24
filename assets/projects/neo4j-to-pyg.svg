@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="520" viewBox="0 0 760 520" role="img" aria-labelledby="t">
+<title id="t">A Neo4j graph becoming index tensors, assigned in ascending key order so a re-run reproduces them</title>
+<style>
+.bg{fill:#f6f4ef}
+.panel{fill:#fffdf8}
+.ink{fill:#16181d}
+.muted{fill:#5d6370}
+.teal{fill:#00938a}
+.amber{fill:#c2621a}
+.blue{fill:#2a5fae}
+.red{fill:#a93226}
+.s-rule{stroke:#d9d4c8}
+.s-faint{stroke:#9aa0a8}
+.s-teal{stroke:#00938a}
+.s-amber{stroke:#c2621a}
+.s-blue{stroke:#2a5fae}
+.s-red{stroke:#a93226}
+.f-faint{fill:#9aa0a8}
+.on-fill{fill:#f6f4ef}
+@media (prefers-color-scheme: dark){
+.bg{fill:#12151b}
+.panel{fill:#181c23}
+.ink{fill:#ecebe6}
+.muted{fill:#9ba1ac}
+.teal{fill:#2fa497}
+.amber{fill:#cf7c33}
+.blue{fill:#6f9ae0}
+.red{fill:#d85f54}
+.s-rule{stroke:#2c313a}
+.s-faint{stroke:#79808c}
+.s-teal{stroke:#2fa497}
+.s-amber{stroke:#cf7c33}
+.s-blue{stroke:#6f9ae0}
+.s-red{stroke:#d85f54}
+.f-faint{fill:#79808c}
+.on-fill{fill:#12151b}
+}
+</style>
+<rect class="bg" width="760" height="520" />
+<text x="56" y="78" class="ink" font-family="'Iowan Old Style', Charter, 'Sitka Text', Cambria, Georgia, serif" font-size="44" font-weight="700">Graph in.</text>
+<text x="56" y="128" class="blue" font-family="'Iowan Old Style', Charter, 'Sitka Text', Cambria, Georgia, serif" font-size="44" font-weight="700">Tensors out.</text>
+<line x1="236" y1="331" x2="190" y2="360" class="s-faint" stroke-width="1.8"/>
+<line x1="190" y1="360" x2="135" y2="351" class="s-faint" stroke-width="1.8"/>
+<line x1="135" y1="351" x2="118" y2="297" class="s-faint" stroke-width="1.8"/>
+<line x1="118" y1="297" x2="145" y2="251" class="s-faint" stroke-width="1.8"/>
+<line x1="145" y1="251" x2="199" y2="234" class="s-faint" stroke-width="1.8"/>
+<line x1="199" y1="234" x2="255" y2="268" class="s-faint" stroke-width="1.8"/>
+<line x1="255" y1="268" x2="236" y2="331" class="s-faint" stroke-width="1.8"/>
+<line x1="236" y1="331" x2="118" y2="297" class="s-faint" stroke-width="1.8"/>
+<line x1="190" y1="360" x2="199" y2="234" class="s-faint" stroke-width="1.8"/>
+<circle cx="236" cy="331" r="14" class="blue"/>
+<circle cx="190" cy="360" r="14" class="teal"/>
+<circle cx="135" cy="351" r="14" class="teal"/>
+<circle cx="118" cy="297" r="14" class="blue"/>
+<circle cx="145" cy="251" r="14" class="teal"/>
+<circle cx="199" cy="234" r="14" class="teal"/>
+<circle cx="255" cy="268" r="14" class="blue"/>
+<path d="M 318 300 l 58 0 m -16 -14 l 16 14 l -16 14" fill="none" class="s-faint" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="418" y="222" width="29" height="21" rx="4" class="blue" opacity="0.16"/>
+<rect x="454" y="222" width="29" height="21" rx="4" class="blue" opacity="0.27"/>
+<rect x="490" y="222" width="29" height="21" rx="4" class="blue" opacity="0.38"/>
+<rect x="526" y="222" width="29" height="21" rx="4" class="blue" opacity="0.49"/>
+<rect x="562" y="222" width="29" height="21" rx="4" class="blue" opacity="0.60"/>
+<rect x="598" y="222" width="29" height="21" rx="4" class="blue" opacity="0.16"/>
+<rect x="634" y="222" width="29" height="21" rx="4" class="blue" opacity="0.27"/>
+<rect x="670" y="222" width="29" height="21" rx="4" class="blue" opacity="0.38"/>
+<rect x="418" y="250" width="29" height="21" rx="4" class="blue" opacity="0.49"/>
+<rect x="454" y="250" width="29" height="21" rx="4" class="blue" opacity="0.60"/>
+<rect x="490" y="250" width="29" height="21" rx="4" class="blue" opacity="0.16"/>
+<rect x="526" y="250" width="29" height="21" rx="4" class="blue" opacity="0.27"/>
+<rect x="562" y="250" width="29" height="21" rx="4" class="blue" opacity="0.38"/>
+<rect x="598" y="250" width="29" height="21" rx="4" class="blue" opacity="0.49"/>
+<rect x="634" y="250" width="29" height="21" rx="4" class="blue" opacity="0.60"/>
+<rect x="670" y="250" width="29" height="21" rx="4" class="blue" opacity="0.16"/>
+<rect x="418" y="278" width="29" height="21" rx="4" class="blue" opacity="0.27"/>
+<rect x="454" y="278" width="29" height="21" rx="4" class="blue" opacity="0.38"/>
+<rect x="490" y="278" width="29" height="21" rx="4" class="blue" opacity="0.49"/>
+<rect x="526" y="278" width="29" height="21" rx="4" class="blue" opacity="0.60"/>
+<rect x="562" y="278" width="29" height="21" rx="4" class="blue" opacity="0.16"/>
+<rect x="598" y="278" width="29" height="21" rx="4" class="blue" opacity="0.27"/>
+<rect x="634" y="278" width="29" height="21" rx="4" class="blue" opacity="0.38"/>
+<rect x="670" y="278" width="29" height="21" rx="4" class="blue" opacity="0.49"/>
+<rect x="418" y="306" width="29" height="21" rx="4" class="blue" opacity="0.60"/>
+<rect x="454" y="306" width="29" height="21" rx="4" class="blue" opacity="0.16"/>
+<rect x="490" y="306" width="29" height="21" rx="4" class="blue" opacity="0.27"/>
+<rect x="526" y="306" width="29" height="21" rx="4" class="blue" opacity="0.38"/>
+<rect x="562" y="306" width="29" height="21" rx="4" class="blue" opacity="0.49"/>
+<rect x="598" y="306" width="29" height="21" rx="4" class="blue" opacity="0.60"/>
+<rect x="634" y="306" width="29" height="21" rx="4" class="blue" opacity="0.16"/>
+<rect x="670" y="306" width="29" height="21" rx="4" class="blue" opacity="0.27"/>
+<rect x="418" y="334" width="29" height="21" rx="4" class="blue" opacity="0.38"/>
+<rect x="454" y="334" width="29" height="21" rx="4" class="blue" opacity="0.49"/>
+<rect x="490" y="334" width="29" height="21" rx="4" class="blue" opacity="0.60"/>
+<rect x="526" y="334" width="29" height="21" rx="4" class="blue" opacity="0.16"/>
+<rect x="562" y="334" width="29" height="21" rx="4" class="blue" opacity="0.27"/>
+<rect x="598" y="334" width="29" height="21" rx="4" class="blue" opacity="0.38"/>
+<rect x="634" y="334" width="29" height="21" rx="4" class="blue" opacity="0.49"/>
+<rect x="670" y="334" width="29" height="21" rx="4" class="blue" opacity="0.60"/>
+<rect x="418" y="362" width="29" height="21" rx="4" class="blue" opacity="0.16"/>
+<rect x="454" y="362" width="29" height="21" rx="4" class="blue" opacity="0.27"/>
+<rect x="490" y="362" width="29" height="21" rx="4" class="blue" opacity="0.38"/>
+<rect x="526" y="362" width="29" height="21" rx="4" class="blue" opacity="0.49"/>
+<rect x="562" y="362" width="29" height="21" rx="4" class="blue" opacity="0.60"/>
+<rect x="598" y="362" width="29" height="21" rx="4" class="blue" opacity="0.16"/>
+<rect x="634" y="362" width="29" height="21" rx="4" class="blue" opacity="0.27"/>
+<rect x="670" y="362" width="29" height="21" rx="4" class="blue" opacity="0.38"/>
+<text x="56" y="490" class="muted" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="25">The same indices on every run.</text>
+</svg>
