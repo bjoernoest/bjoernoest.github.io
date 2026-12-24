@@ -235,6 +235,40 @@ h1 {
   color: var(--muted);
 }
 
+.hero-proof {
+  display: grid;
+  gap: 8px;
+  max-width: 56ch;
+  margin: 26px 0 0;
+  padding: 16px 0 0;
+  border-top: 1px solid var(--rule);
+  list-style: none;
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+
+.hero-proof li {
+  display: grid;
+  grid-template-columns: 58px minmax(0, 1fr);
+  align-items: baseline;
+}
+
+.hero-proof span {
+  color: var(--muted);
+  font-family: var(--mono);
+  font-size: 0.76rem;
+}
+
+.hero-proof a {
+  color: var(--ink);
+  text-decoration-color: var(--rule);
+}
+
+.hero-proof a:hover {
+  color: var(--accent);
+  text-decoration-color: currentColor;
+}
+
 .hero-actions {
   display: flex;
   flex-wrap: wrap;
