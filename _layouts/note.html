@@ -1,0 +1,15 @@
+---
+layout: page
+---
+    <article class="container note">
+      <header class="page-head">
+        <p class="page-crumb"><a href="/">Bjoern Oest Hansen</a> / <a href="/notes/">Notes</a></p>
+        <h1>{{ page.title | escape }}</h1>
+        <p class="note-meta"><time datetime="{{ page.date | date: '%Y-%m-%d' }}">{{ page.date | date: '%-d %B %Y' }}</time>{% if page.topics %} · {{ page.topics | join: ', ' | escape }}{% endif %}</p>
+      </header>
+      <div class="note-body">
+{{ content }}
+      </div>
+{% if page.linkedin %}      <p class="more-link"><a class="link-out" href="{{ page.linkedin | escape }}">Discuss this on LinkedIn</a></p>
+{% endif %}      <p class="note-byline">Bjoern Oest Hansen works on knowledge graphs, AI agents and scientific discovery. <a href="/">More about me</a> or <a href="/notes/">all notes</a>.</p>
+    </article>

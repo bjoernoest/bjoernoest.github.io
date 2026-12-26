@@ -1,0 +1,39 @@
+name: Check site
+
+# Builds each merge request with the same builder GitHub Pages uses,
+# so a mistake in a note shows up before it reaches bjoernoest.dk.
+on: pull_request
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/jekyll-build-pages@v1
+        with:
+          source: ./
+          destination: ./_site
+      - name: Check the built files
+        run: |
+          python3 - <<'PY'
+          import json, pathlib, re, xml.dom.minidom as x
+          s = pathlib.Path('_site')
+          for f in ('sitemap.xml', 'feed.xml'):
+              x.parseString((s / f).read_bytes())
+          assert (s / 'llms.txt').read_text().startswith('# Bjoern Oest Hansen')
+          pages = [s / 'index.html', s / 'publications/index.html', *s.glob('notes/**/index.html')]
+          notes = list(pathlib.Path('_posts').glob('*.md'))
+          for p in pages:
+              t = p.read_text()
+              assert t.startswith('<!DOCTYPE html>') and '{{' not in t and '{%' not in t, p
+              for b in re.findall(r'ld\+json">(.*?)</script>', t, re.S):
+                  json.loads(b)
+          print(len(pages), 'pages ok,', len(notes), 'notes in _posts')
+          for p in pages:
+              print(' ', p)
+          print((s / 'sitemap.xml').read_text())
+          print((s / 'llms.txt').read_text())
+          PY
