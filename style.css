@@ -815,6 +815,33 @@ h1 {
   margin-top: 26px;
 }
 
+.pub-intro {
+  max-width: 64ch;
+  margin-bottom: 28px;
+}
+
+/* Publications page */
+
+.page-head {
+  padding-top: 72px;
+  padding-bottom: 56px;
+}
+
+.page-head h1 {
+  margin: 14px 0 18px;
+  font-size: clamp(2rem, 5vw, 3rem);
+}
+
+.page-head p {
+  max-width: 64ch;
+}
+
+.page-crumb,
+.nav-back {
+  color: var(--muted);
+  font-size: 0.93rem;
+}
+
 /* Contact */
 
 .section-contact {

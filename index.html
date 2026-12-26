@@ -29,57 +29,105 @@
   <meta name="twitter:image" content="https://bjoernoest.dk/assets/og-image.png" />
 
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "Person",
-    "name": "Bjoern Oest Hansen",
-    "alternateName": [
-      "Björn Oest Hansen",
-      "Bjørn Øst Hansen",
-      "Bjorn Oest Hansen",
-      "Bjorn Ost Hansen",
-      "Björn Öst Hansen"
-    ],
-    "jobTitle": "AI & Knowledge Discovery Leader",
-    "worksFor": {
-      "@type": "Organization",
-      "name": "KWS Group"
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "ProfilePage",
+      "@id": "https://bjoernoest.dk/#page",
+      "url": "https://bjoernoest.dk/",
+      "name": "Bjoern Oest Hansen",
+      "dateModified": "2026-12-26",
+      "isPartOf": {
+        "@id": "https://bjoernoest.dk/#website"
+      },
+      "mainEntity": {
+        "@id": "https://bjoernoest.dk/#person"
+      }
     },
-    "address": {
-      "@type": "PostalAddress",
-      "addressLocality": "Leipzig",
-      "addressCountry": "DE"
+    {
+      "@type": "Person",
+      "@id": "https://bjoernoest.dk/#person",
+      "name": "Bjoern Oest Hansen",
+      "alternateName": [
+        "Björn Oest Hansen",
+        "Bjørn Øst Hansen",
+        "Bjorn Oest Hansen",
+        "Bjorn Ost Hansen",
+        "Björn Öst Hansen"
+      ],
+      "jobTitle": "AI & Knowledge Discovery Leader",
+      "worksFor": {
+        "@type": "Organization",
+        "name": "KWS Group"
+      },
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Leipzig",
+        "addressCountry": "DE"
+      },
+      "alumniOf": [
+        {
+          "@type": "CollegeOrUniversity",
+          "name": "University of Copenhagen"
+        },
+        {
+          "@type": "ResearchOrganization",
+          "name": "Max Planck Institute of Molecular Plant Physiology"
+        }
+      ],
+      "knowsLanguage": [
+        "da",
+        "en",
+        "de",
+        "es"
+      ],
+      "url": "https://bjoernoest.dk/",
+      "sameAs": [
+        "https://www.linkedin.com/in/bjoernoest",
+        "https://scholar.google.com/citations?user=ToOD3C0AAAAJ",
+        "https://orcid.org/0000-0001-7620-5422",
+        "https://github.com/bjoernoest"
+      ],
+      "knowsAbout": [
+        "Artificial Intelligence",
+        "Knowledge Graphs",
+        "Graph Neural Networks",
+        "AI Agents",
+        "Network Visualisation",
+        "Generative AI",
+        "Large Language Models",
+        "Retrieval-Augmented Generation",
+        "Candidate Gene Discovery",
+        "Computational Biology",
+        "Machine Learning",
+        "R&D Leadership",
+        "Talent Development",
+        "AI Governance",
+        "Scientific Knowledge Extraction",
+        "Plant Breeding",
+        "Data Integration",
+        "Gene Function Prediction"
+      ],
+      "description": "Bjoern Oest Hansen leads Knowledge Discovery & AI at KWS and works on knowledge graphs, scientific AI and candidate gene discovery.",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "ORCID",
+        "value": "0000-0001-7620-5422"
+      }
     },
-    "alumniOf": [
-      { "@type": "CollegeOrUniversity", "name": "University of Copenhagen" },
-      { "@type": "ResearchOrganization", "name": "Max Planck Institute of Molecular Plant Physiology" }
-    ],
-    "knowsLanguage": ["da", "en", "de", "es"],
-    "url": "https://bjoernoest.dk/",
-    "sameAs": [
-      "https://www.linkedin.com/in/bjoernoest",
-      "https://scholar.google.com/citations?user=ToOD3C0AAAAJ",
-      "https://orcid.org/0000-0001-7620-5422",
-      "https://github.com/bjoernoest"
-    ],
-    "knowsAbout": [
-      "Artificial Intelligence",
-      "Knowledge Graphs",
-      "Graph Neural Networks",
-      "AI Agents",
-      "Network Visualisation",
-      "Generative AI",
-      "Large Language Models",
-      "Retrieval-Augmented Generation",
-      "Candidate Gene Discovery",
-      "Computational Biology",
-      "Machine Learning",
-      "R&D Leadership",
-      "Talent Development",
-      "AI Governance",
-      "Scientific Knowledge Extraction"
-    ]
-  }
+    {
+      "@type": "WebSite",
+      "@id": "https://bjoernoest.dk/#website",
+      "url": "https://bjoernoest.dk/",
+      "name": "Bjoern Oest Hansen",
+      "inLanguage": "en",
+      "publisher": {
+        "@id": "https://bjoernoest.dk/#person"
+      }
+    }
+  ]
+}
   </script>
 
   <link rel="stylesheet" href="style.css" />
@@ -522,21 +570,21 @@
               <p class="pub-meta">Patent<br />US 12,451,215 B2</p>
               <div>
                 <h3><a href="https://patents.google.com/patent/US12451215B2/en">Identifying candidate gene locations and sequence variants linked to phenotypic traits</a></h3>
-                <p class="pub-detail">Sole inventor. Granted October 2025. Full title: <em>Method for Identifying a Candidate, Namely a Gene Location and/or a Sequence Variant, Indicative for at Least One Phenotypic Trait.</em></p>
+                <p class="pub-detail"><a href="https://patentsgazette.uspto.gov/week42/OG/html/1539-3/US12451215-20251021.html">Sole inventor</a>. Granted October 2025. Full title: <em>Method for Identifying a Candidate, Namely a Gene Location and/or a Sequence Variant, Indicative for at Least One Phenotypic Trait.</em></p>
               </div>
             </li>
             <li>
-              <p class="pub-meta">Talk<br />Neo4j</p>
+              <p class="pub-meta">Talk<br />Neo4j GraphTalk Munich 2026</p>
               <div>
                 <h3><a href="https://www.youtube.com/watch?v=COBAk4dHqVo">From Graph to Gene: Knowledge Graphs and AI for Explainable Gene Discovery</a></h3>
-                <p class="pub-detail">How KWS uses knowledge graphs and AI to make gene discovery explainable. Video.</p>
+                <p class="pub-detail">How KWS uses knowledge graphs and AI to make gene discovery explainable. Video. Listed in the <a href="https://events.neo4j.com/graphtalkpharmalifesciencesde">event programme</a>.</p>
               </div>
             </li>
             <li>
               <p class="pub-meta">Talk<br />AWS Summit Hamburg 2025</p>
               <div>
                 <h3>AI Power Search</h3>
-                <p class="pub-detail">With Adastra, on AI-powered search over scientific articles.</p>
+                <p class="pub-detail">With Adastra, on AI-powered search over scientific articles. Mentioned in <a href="https://medium.com/@andreas.wittmann/aws-summit-hamburg-2025-a-personal-insight-into-the-future-of-generative-ai-12f6ff84f06a">an attendee's review</a>.</p>
               </div>
             </li>
             <li>
@@ -575,7 +623,7 @@
               </div>
             </li>
           </ul>
-          <p class="more-link"><a class="link-out" href="https://scholar.google.com/citations?user=ToOD3C0AAAAJ&hl=en">Full publication list on Google Scholar</a></p>
+          <p class="more-link"><a class="link-out" href="/publications/">All publications, patent and talks</a></p>
         </div>
       </div>
     </section>
@@ -587,7 +635,8 @@
           <h2 class="contact-title">Let's talk.</h2>
           <p class="contact-text">
             Scientific AI, knowledge discovery or building an R&amp;D data capability: I'm always happy
-            to hear from people working on these problems.
+            to hear from people working on these problems. I also speak on knowledge graphs, explainable
+            AI and candidate gene discovery, so get in touch about talks and panels.
           </p>
           <a class="button button-light" href="mailto:bjoernoesth@gmail.com">bjoernoesth@gmail.com</a>
           <ul class="contact-links">
