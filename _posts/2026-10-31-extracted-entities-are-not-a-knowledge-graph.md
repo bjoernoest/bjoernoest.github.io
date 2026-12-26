@@ -1,7 +1,6 @@
 ---
 title: A collection of extracted entities is not a knowledge graph
 description: LLMs make entity extraction easy. Without normalization and entity resolution, graph analytics measures extraction artefacts, not knowledge.
-date: 2026-12-26 12:00:00 +0100
 topics: [knowledge graphs, entity resolution, GraphRAG, LLMs]
 ---
 A lot of people think they have a knowledge graph. In reality, they have a very large collection of extracted entities.

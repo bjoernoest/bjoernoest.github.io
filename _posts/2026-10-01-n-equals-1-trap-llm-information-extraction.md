@@ -1,7 +1,6 @@
 ---
 title: Are we falling into the n=1 trap when evaluating LLM-based information extraction?
 description: LLMs are probabilistic. Run an extraction pipeline once and you measure a sample, not its performance. Ask how reproducible it is.
-date: 2026-12-26 13:00:00 +0100
 topics: [LLMs, information extraction, evaluation, reproducibility]
 ---
 I don't post much, but this time I can't help it.
