@@ -1,0 +1,24 @@
+---
+layout: page
+title: Notes on AI agents, knowledge graphs and scientific discovery
+description: Short notes by Bjoern Oest Hansen on AI agents, knowledge graphs, explainable graph machine learning and AI in research.
+permalink: /notes/
+---
+    <div class="container page-head">
+      <p class="page-crumb"><a href="/">Bjoern Oest Hansen</a> / Notes</p>
+      <h1>Notes</h1>
+      <p>Short takes on AI agents, knowledge graphs and scientific discovery. Follow by <a href="/feed.xml">RSS</a> or on <a href="https://www.linkedin.com/in/bjoernoest">LinkedIn</a>.</p>
+    </div>
+    <section class="section">
+      <div class="container">
+        <ul class="pubs">
+{% for post in site.posts %}          <li>
+            <p class="pub-meta">{{ post.date | date: '%-d %b %Y' }}</p>
+            <div>
+              <h2><a href="{{ post.url }}">{{ post.title | escape }}</a></h2>
+              <p class="pub-detail">{{ post.description | default: post.excerpt | strip_html | strip_newlines | escape }}</p>
+            </div>
+          </li>
+{% endfor %}        </ul>
+      </div>
+    </section>

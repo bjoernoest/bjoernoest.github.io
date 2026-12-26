@@ -1,0 +1,21 @@
+---
+layout: null
+---
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Notes by Bjoern Oest Hansen</title>
+  <subtitle>AI agents, knowledge graphs, scientific discovery</subtitle>
+  <link href="{{ site.url }}/feed.xml" rel="self" />
+  <link href="{{ site.url }}/notes/" />
+  <id>{{ site.url }}/notes/</id>
+  <updated>{{ site.time | date: '%Y-%m-%dT%H:%M:%SZ' }}</updated>
+  <author><name>Bjoern Oest Hansen</name><uri>{{ site.url }}/</uri></author>
+{% for post in site.posts limit: 30 %}  <entry>
+    <title>{{ post.title | escape }}</title>
+    <link href="{{ site.url }}{{ post.url }}" />
+    <id>{{ site.url }}{{ post.url }}</id>
+    <published>{{ post.date | date: '%Y-%m-%d' }}T00:00:00Z</published>
+    <updated>{{ post.updated | default: post.date | date: '%Y-%m-%d' }}T00:00:00Z</updated>
+    <content type="html">{{ post.content | escape }}</content>
+  </entry>
+{% endfor %}</feed>

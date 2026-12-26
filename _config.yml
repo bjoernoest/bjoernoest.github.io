@@ -1,0 +1,17 @@
+# GitHub Pages builds the site with Jekyll. Only the notes, the front page,
+# the sitemap and llms.txt use it; every other file is copied as it is.
+title: Bjoern Oest Hansen
+url: https://bjoernoest.dk
+baseurl: ""
+timezone: Europe/Berlin
+permalink: /notes/:title/
+future: false
+markdown: kramdown
+exclude:
+  - README.md
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: note

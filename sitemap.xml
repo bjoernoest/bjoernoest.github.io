@@ -1,11 +1,12 @@
+---
+layout: null
+---
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://bjoernoest.dk/</loc>
-    <lastmod>2026-12-26</lastmod>
-  </url>
-  <url>
-    <loc>https://bjoernoest.dk/publications/</loc>
-    <lastmod>2026-12-26</lastmod>
-  </url>
+  <url><loc>{{ site.url }}/</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>{{ site.url }}/publications/</loc><lastmod>2026-12-26</lastmod></url>
+{% if site.posts.size > 0 %}  <url><loc>{{ site.url }}/notes/</loc><lastmod>{{ site.posts.first.date | date: '%Y-%m-%d' }}</lastmod></url>
+{% endif %}{% for post in site.posts %}  <url><loc>{{ site.url }}{{ post.url }}</loc><lastmod>{{ post.updated | default: post.date | date: '%Y-%m-%d' }}</lastmod></url>
+{% endfor %}  <url><loc>{{ site.url }}/cytoscapejs_contextnet/</loc></url>
+  <url><loc>{{ site.url }}/gnninspect/</loc></url>
 </urlset>

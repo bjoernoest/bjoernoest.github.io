@@ -1,10 +1,13 @@
+---
+layout: null
+---
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
 
-  <title>Bjoern Oest Hansen | AI & Knowledge Discovery Leader</title>
+  <title>Bjoern Oest Hansen | AI Agents, Knowledge Graphs, Scientific Discovery</title>
   <meta name="description" content="Bjoern Oest Hansen leads a Knowledge Discovery & AI team, building scientific AI, knowledge graphs and discovery platforms for research." />
   <meta name="author" content="Bjoern Oest Hansen" />
   <meta name="keywords" content="Bjoern Oest Hansen, Björn Oest Hansen, Bjørn Øst Hansen, Bjorn Oest Hansen, Bjorn Ost Hansen, Björn Öst Hansen, AI leader, knowledge discovery, knowledge graphs, scientific AI, R&D transformation, discovery platforms, candidate gene discovery, generative AI, large language models, machine learning" />
@@ -14,7 +17,7 @@
   <meta name="theme-color" content="#12151b" media="(prefers-color-scheme: dark)" />
   <link rel="canonical" href="https://bjoernoest.dk/" />
 
-  <meta property="og:title" content="Bjoern Oest Hansen | AI & Knowledge Discovery Leader" />
+  <meta property="og:title" content="Bjoern Oest Hansen | AI Agents, Knowledge Graphs, Scientific Discovery" />
   <meta property="og:description" content="Building scientific AI, knowledge graphs and discovery platforms for R&D." />
   <meta property="og:type" content="profile" />
   <meta property="og:url" content="https://bjoernoest.dk/" />
@@ -24,7 +27,7 @@
   <meta property="og:image:alt" content="Bjoern Oest Hansen, AI & Knowledge Discovery Leader" />
 
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Bjoern Oest Hansen | AI & Knowledge Discovery Leader" />
+  <meta name="twitter:title" content="Bjoern Oest Hansen | AI Agents, Knowledge Graphs, Scientific Discovery" />
   <meta name="twitter:description" content="Building scientific AI, knowledge graphs and discovery platforms for R&D." />
   <meta name="twitter:image" content="https://bjoernoest.dk/assets/og-image.png" />
 
@@ -130,6 +133,7 @@
 }
   </script>
 
+  <link rel="alternate" type="application/atom+xml" title="Notes by Bjoern Oest Hansen" href="/feed.xml" />
   <link rel="stylesheet" href="style.css" />
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
   <link rel="icon" href="assets/favicon.png" type="image/png" />
@@ -153,7 +157,8 @@
         <a href="#experience">Experience</a>
         <a href="#expertise">Expertise</a>
         <a href="#publications">Publications</a>
-        <a href="#contact">Contact</a>
+{% if site.posts.size > 0 %}        <a href="/notes/">Notes</a>
+{% endif %}        <a href="#contact">Contact</a>
       </div>
     </nav>
   </header>
@@ -162,15 +167,15 @@
     <section id="top" class="hero">
       <div class="container hero-grid">
         <div class="hero-text">
-          <p class="kicker">AI &amp; Knowledge Discovery Leader · Leipzig, Germany</p>
+          <p class="kicker">AI Agents, Knowledge Graphs, Scientific Discovery</p>
           <h1>Bjoern Oest Hansen</h1>
           <p class="lead">
             I build scientific AI, knowledge graphs and discovery platforms that turn fragmented
             research knowledge into better decisions.
           </p>
           <p class="hero-current">
-            Currently leading the Knowledge Discovery &amp; AI team at KWS, and helping train new
-            scientists through its Data Science Academy.
+            AI &amp; Knowledge Discovery Leader in Leipzig, Germany. Currently leading the Knowledge
+            Discovery &amp; AI team at KWS, and helping train new scientists through its Data Science Academy.
           </p>
           <ul class="hero-proof">
             <li><span>Patent</span> <a href="https://patents.google.com/patent/US12451215B2/en">US 12,451,215 B2, candidate gene identification (sole inventor)</a></li>
@@ -628,9 +633,28 @@
       </div>
     </section>
 
-    <section id="contact" class="section section-contact">
+{% if site.posts.size > 0 %}    <section id="notes" class="section section-alt">
       <div class="container section-grid">
-        <p class="section-label"><span class="section-num">08</span> Contact</p>
+        <p class="section-label"><span class="section-num">08</span> Notes</p>
+        <div class="section-body">
+          <h2 class="section-title">Latest notes</h2>
+          <ul class="pubs">
+{% for post in site.posts limit: 3 %}            <li>
+              <p class="pub-meta">{{ post.date | date: '%-d %b %Y' }}</p>
+              <div>
+                <h3><a href="{{ post.url }}">{{ post.title | escape }}</a></h3>
+                <p class="pub-detail">{{ post.description | default: post.excerpt | strip_html | strip_newlines | escape }}</p>
+              </div>
+            </li>
+{% endfor %}          </ul>
+          <p class="more-link"><a class="link-out" href="/notes/">All notes</a></p>
+        </div>
+      </div>
+    </section>
+
+{% endif %}    <section id="contact" class="section section-contact">
+      <div class="container section-grid">
+        <p class="section-label"><span class="section-num">{% if site.posts.size > 0 %}09{% else %}08{% endif %}</span> Contact</p>
         <div class="section-body">
           <h2 class="contact-title">Let's talk.</h2>
           <p class="contact-text">

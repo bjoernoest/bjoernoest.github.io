@@ -1,0 +1,37 @@
+---
+layout: null
+---
+# Bjoern Oest Hansen
+
+> AI agents, knowledge graphs, scientific discovery. Bjoern Oest Hansen leads the Knowledge Discovery & AI team at KWS and is based in Leipzig, Germany. He builds AI for science whose evidence can be checked.
+
+- Name: Bjoern Oest Hansen (also written Bjørn Øst Hansen, Björn Oest Hansen, Bjorn Oest Hansen)
+- Topics: AI agents, knowledge graphs, GraphRAG, graph neural networks, explainable AI, candidate gene discovery, gene function prediction
+- Patent: US 12,451,215 B2, sole inventor, granted October 2025
+- Education: MSc and BSc, Biology–Biotechnology, University of Copenhagen; doctoral researcher, Max Planck Institute of Molecular Plant Physiology (PhD submission pending)
+- Available for: talks and panels on knowledge graphs, explainable AI and candidate gene discovery
+
+## Main pages
+
+- [Profile]({{ site.url }}/): Work, leadership, projects, experience and contact
+- [Publications, patent and talks]({{ site.url }}/publications/): Full list with links to sources
+- [Notes]({{ site.url }}/notes/): Short takes on AI agents, knowledge graphs and scientific discovery
+
+{% if site.posts.size > 0 %}## Notes
+
+{% for post in site.posts limit: 50 %}- [{{ post.title }}]({{ site.url }}{{ post.url }}): {{ post.description | default: post.excerpt | strip_html | strip_newlines }}
+{% endfor %}
+{% endif %}## Open-source projects
+
+- [gnninspect](https://github.com/bjoernoest/gnninspect): Packages a graph model's prediction with its explanation and tests whether the explanation holds
+- [Keystone](https://github.com/bjoernoest/keystone): Tells an AI agent when the evidence behind a claim is thinner than it looks
+- [ContextNet](https://github.com/bjoernoest/cytoscapejs_contextnet): Makes dense biological networks readable by condition, cell location and species
+- [neo4j-to-pyg](https://github.com/bjoernoest/neo4j-to-pyg): Exports a Neo4j graph as a versioned snapshot for PyTorch Geometric
+- [cypher2cytoscape](https://github.com/bjoernoest/cypher2cytoscape): Draws Cypher query results as an interactive network
+
+## Profiles
+
+- [LinkedIn](https://www.linkedin.com/in/bjoernoest)
+- [GitHub](https://github.com/bjoernoest)
+- [Google Scholar](https://scholar.google.com/citations?user=ToOD3C0AAAAJ)
+- [ORCID](https://orcid.org/0000-0001-7620-5422)
