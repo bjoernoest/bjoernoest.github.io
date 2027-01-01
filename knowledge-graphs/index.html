@@ -1,0 +1,58 @@
+---
+layout: page
+title: Knowledge graphs in plant breeding and life science R&D
+description: How Bjoern Oest Hansen, AI leader and knowledge graph expert, builds and leads knowledge graph work in plant breeding and life science R&D.
+permalink: /knowledge-graphs/
+---
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebPage",
+      "@id": "https://bjoernoest.dk/knowledge-graphs/#page",
+      "url": "https://bjoernoest.dk/knowledge-graphs/",
+      "name": "Knowledge graphs in plant breeding and life science R&D",
+      "inLanguage": "en",
+      "datePublished": "2027-01-01",
+      "dateModified": "2027-01-01",
+      "isPartOf": { "@id": "https://bjoernoest.dk/#website" },
+      "author": { "@type": "Person", "@id": "https://bjoernoest.dk/#person", "name": "Bjoern Oest Hansen", "url": "https://bjoernoest.dk/" },
+      "about": ["Knowledge graphs", "Plant breeding", "Candidate gene discovery", "Explainable AI"]
+    }
+    </script>
+    <article class="container note">
+      <header class="page-head">
+        <p class="page-crumb"><a href="/">Bjoern Oest Hansen</a> / Knowledge graphs</p>
+        <h1>Knowledge graphs in plant breeding and life science R&amp;D</h1>
+      </header>
+      <div class="note-body">
+        <p>I'm Bjoern Oest Hansen, an AI leader and knowledge graph expert based in Leipzig, Germany. I lead the Knowledge Discovery &amp; AI team at KWS, a plant breeding company. This page explains what knowledge graphs do in research, and how I approach them.</p>
+
+        <h2>What a knowledge graph does in plant breeding</h2>
+        <p>Evidence about a gene is spread over papers, databases, experiments and spreadsheets. A knowledge graph connects it: genes, traits, species, experiments and publications become nodes, and the evidence between them becomes typed links.</p>
+        <p>Researchers can then ask which genes may influence a trait, and see why. Link prediction can suggest connections nobody has recorded yet. These are hypotheses to test, not answers.</p>
+
+        <h2>How I approach it</h2>
+        <ul>
+          <li><strong>Normalise first.</strong> Maize and corn must be one node, and a gene with five names must be one gene. Otherwise <a href="/notes/extracted-entities-are-not-a-knowledge-graph/">you have extracted entities, not a knowledge graph</a>.</li>
+          <li><strong>Measure the extraction.</strong> Language models vary between runs, so <a href="/notes/n-equals-1-trap-llm-information-extraction/">one evaluation run is a sample, not a result</a>.</li>
+          <li><strong>Make predictions checkable.</strong> A score is not enough. <a href="/gnninspect/">gnninspect</a> lets a reader query what a graph model's prediction rested on, and whether its explanation holds.</li>
+          <li><strong>Count independent evidence.</strong> Five citations can trace back to one source. <a href="https://github.com/bjoernoest/keystone">Keystone</a> shows an AI agent when that happens.</li>
+        </ul>
+
+        <h2>Leading knowledge graph and AI work</h2>
+        <p>The technology is only part of the job. I set up the Knowledge Discovery &amp; AI function at KWS, including its strategy and roadmap, and lead a team of five data scientists and bioinformaticians. I also led R&amp;D's technical input to the company's AI compliance guidelines.</p>
+        <p>Before KWS I founded OmicsDriven, where I built a Neo4j knowledge graph platform covering more than 200 species. The methods carry over to other fields where evidence is scattered, such as microbial, industrial and biomedical research.</p>
+
+        <h2>Talks, patent and publications</h2>
+        <ul>
+          <li>Talk: <a href="https://www.youtube.com/watch?v=COBAk4dHqVo">From Graph to Gene: Knowledge Graphs and AI for Explainable Gene Discovery</a>, Neo4j GraphTalk, 2026</li>
+          <li>Patent: <a href="https://patents.google.com/patent/US12451215B2/en">US 12,451,215 B2</a>, on identifying candidate gene locations and sequence variants linked to traits (sole inventor)</li>
+          <li>Book chapter: <a href="https://doi.org/10.1007/978-981-16-6795-4_7">The Use of Data Integration and Knowledge Graphs in Modern Molecular Plant Breeding</a>, Springer, 2022</li>
+          <li>Webinar: <a href="https://www.youtube.com/watch?v=KEeh4WuSm-4&amp;t=901s">Use of Ontologies and Knowledge Graphs by BASF and KWS</a></li>
+        </ul>
+        <p>See <a href="/publications/">all publications and talks</a>.</p>
+
+        <h2>Work with me</h2>
+        <p>I'm always happy to discuss how to lead AI in R&amp;D, and to hear about talks, reviews and research collaborations. <a href="mailto:bjoernoesth@gmail.com">Send me an email</a> or find me on <a href="https://www.linkedin.com/in/bjoernoest">LinkedIn</a>.</p>
+      </div>
+    </article>

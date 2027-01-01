@@ -12,6 +12,7 @@ Personal professional website for Bjoern Oest Hansen, served at https://bjoernoe
 - `style.css`: Styling
 - `robots.txt`: Search engine crawling settings
 - `publications/`: Publications, patent and talks
+- `knowledge-graphs/`: Page on knowledge graphs in plant breeding and life science R&D
 - `_posts/`: Notes, one Markdown file each
 - `_layouts/`: Page templates for the notes
 - `sitemap.xml`, `feed.xml`, `llms.txt`: Sitemap, RSS feed and summary for AI tools; new notes are added automatically
