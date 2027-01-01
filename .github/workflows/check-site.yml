@@ -24,7 +24,7 @@ jobs:
           for f in ('sitemap.xml', 'feed.xml'):
               x.parseString((s / f).read_bytes())
           assert (s / 'llms.txt').read_text().startswith('# Bjoern Oest Hansen')
-          pages = [s / 'index.html', s / 'publications/index.html', s / 'knowledge-graphs/index.html', *s.glob('notes/**/index.html')]
+          pages = [s / 'index.html', s / 'publications/index.html', s / 'knowledge-graphs/index.html', s / 'agentic-ai/index.html', *s.glob('notes/**/index.html')]
           notes = list(pathlib.Path('_posts').glob('*.md'))
           for p in pages:
               t = p.read_text()

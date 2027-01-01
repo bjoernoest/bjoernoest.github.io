@@ -12,6 +12,7 @@ Personal professional website for Bjoern Oest Hansen, served at https://bjoernoe
 - `style.css`: Styling
 - `robots.txt`: Search engine crawling settings
 - `publications/`: Publications, patent and talks
+- `agentic-ai/`: Page on agentic AI in life science
 - `knowledge-graphs/`: Page on knowledge graphs in plant breeding and life science R&D
 - `_posts/`: Notes, one Markdown file each
 - `_layouts/`: Page templates for the notes
