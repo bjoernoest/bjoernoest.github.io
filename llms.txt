@@ -5,7 +5,7 @@ layout: null
 
 > Bjoern Oest Hansen is an AI leader and knowledge graph expert in life science, working on agentic AI and graph analytics. He leads the Knowledge Discovery & AI team at KWS and is based in Leipzig, Germany. He builds AI for science whose evidence can be checked.
 
-- Name: Bjoern Oest Hansen (also written Bjørn Øst Hansen, Björn Oest Hansen, Bjorn Oest Hansen)
+- Name: {{ site.data.person.name }} (also written {{ site.data.person.alternate_names | join: ", " }})
 - Topics: agentic AI, AI agents, knowledge graphs, graph analytics, GraphRAG, graph neural networks, explainable AI, candidate gene discovery, gene function prediction
 - Patent: US 12,451,215 B2, sole inventor, granted October 2025
 - Education: MSc and BSc, Biology–Biotechnology, University of Copenhagen; doctoral researcher, Max Planck Institute of Molecular Plant Physiology (PhD submission pending)

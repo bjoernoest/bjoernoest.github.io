@@ -1,0 +1,3 @@
+{%- assign names = site.data.person.alternate_names -%}
+{%- assign last_but_one = names.size | minus: 1 -%}
+Also written {% for n in names %}{{ n }}{% if forloop.last %}.{% elsif forloop.index == last_but_one %} and {% else %}, {% endif %}{% endfor -%}

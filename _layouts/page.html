@@ -7,6 +7,7 @@
   <title>{{ page.title | escape }} | Bjoern Oest Hansen</title>
   <meta name="description" content="{{ page.description | default: page.excerpt | strip_html | strip_newlines | truncate: 200 | escape }}" />
   <meta name="author" content="Bjoern Oest Hansen" />
+  {% include keywords.html %}
   <meta name="color-scheme" content="light dark" />
   <meta name="theme-color" content="#f6f4ef" media="(prefers-color-scheme: light)" />
   <meta name="theme-color" content="#12151b" media="(prefers-color-scheme: dark)" />
@@ -18,6 +19,9 @@
   <meta property="og:type" content="{% if page.date %}article{% else %}website{% endif %}" />
   <meta property="og:url" content="{{ site.url }}{{ page.url }}" />
   <meta property="og:image" content="{{ site.url }}/assets/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Bjoern Oest Hansen, AI leader and knowledge graph expert" />
   <meta name="twitter:card" content="summary_large_image" />
 {% if page.date %}
   <script type="application/ld+json">
@@ -32,7 +36,7 @@
     "url": "{{ site.url }}{{ page.url }}",
     "mainEntityOfPage": "{{ site.url }}{{ page.url }}",
     "image": "{{ site.url }}/assets/og-image.png",
-    "author": { "@type": "Person", "@id": "{{ site.url }}/#person", "name": "Bjoern Oest Hansen", "url": "{{ site.url }}/" }
+    "author": {% include author.json %}
   }
   </script>
 {% endif %}
@@ -56,7 +60,7 @@
   <footer class="footer">
     <div class="container">
       <p>© 2026 <a href="/">Bjoern Oest Hansen</a> · <a href="/feed.xml">RSS</a></p>
-      <p>Also written Björn Oest Hansen, Bjørn Øst Hansen, Bjorn Oest Hansen, Bjorn Ost Hansen and Björn Öst Hansen.</p>
+      <p>{% include name-variants.html %}</p>
     </div>
   </footer>
 </body>
