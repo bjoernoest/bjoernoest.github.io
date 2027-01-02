@@ -3,10 +3,10 @@ layout: null
 ---
 # Bjoern Oest Hansen
 
-> AI agents, knowledge graphs, scientific discovery. Bjoern Oest Hansen leads the Knowledge Discovery & AI team at KWS and is based in Leipzig, Germany. He builds AI for science whose evidence can be checked.
+> Bjoern Oest Hansen is an AI leader and knowledge graph expert in life science, working on agentic AI and graph analytics. He leads the Knowledge Discovery & AI team at KWS and is based in Leipzig, Germany. He builds AI for science whose evidence can be checked.
 
 - Name: Bjoern Oest Hansen (also written Bjørn Øst Hansen, Björn Oest Hansen, Bjorn Oest Hansen)
-- Topics: AI agents, knowledge graphs, GraphRAG, graph neural networks, explainable AI, candidate gene discovery, gene function prediction
+- Topics: agentic AI, AI agents, knowledge graphs, graph analytics, GraphRAG, graph neural networks, explainable AI, candidate gene discovery, gene function prediction
 - Patent: US 12,451,215 B2, sole inventor, granted October 2025
 - Education: MSc and BSc, Biology–Biotechnology, University of Copenhagen; doctoral researcher, Max Planck Institute of Molecular Plant Physiology (PhD submission pending)
 - Available for: talks and panels on knowledge graphs, explainable AI and candidate gene discovery
@@ -14,6 +14,8 @@ layout: null
 ## Main pages
 
 - [Profile]({{ site.url }}/): Work, leadership, projects, experience and contact
+- [Knowledge graphs]({{ site.url }}/knowledge-graphs/): His approach to knowledge graphs in plant breeding and life science R&D
+- [Agentic AI]({{ site.url }}/agentic-ai/): His approach to AI agents in life science research
 - [Publications, patent and talks]({{ site.url }}/publications/): Full list with links to sources
 - [Notes]({{ site.url }}/notes/): Short takes on AI agents, knowledge graphs and scientific discovery
 
@@ -35,3 +37,4 @@ layout: null
 - [GitHub](https://github.com/bjoernoest)
 - [Google Scholar](https://scholar.google.com/citations?user=ToOD3C0AAAAJ)
 - [ORCID](https://orcid.org/0000-0001-7620-5422)
+- [Sessionize speaker profile](https://sessionize.com/bjoern-oest-hansen)
