@@ -1,0 +1,1 @@
+{ "@type": "Person", "@id": "{{ site.url }}/#person", "name": {{ site.data.person.name | jsonify }}, "alternateName": {{ site.data.person.alternate_names | jsonify }}, "url": "{{ site.url }}/" }

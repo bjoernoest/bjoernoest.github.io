@@ -1,0 +1,13 @@
+# The one place the name and its spellings are defined. The layouts, the front
+# page, the publications page and llms.txt all read this file, so a spelling
+# added here reaches every page's keywords, structured data and footer.
+name: Bjoern Oest Hansen
+given_name: Bjoern
+additional_name: Oest
+family_name: Hansen
+alternate_names:
+  - Björn Oest Hansen
+  - Bjørn Øst Hansen
+  - Bjorn Oest Hansen
+  - Bjorn Ost Hansen
+  - Björn Öst Hansen

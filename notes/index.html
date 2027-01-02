@@ -1,9 +1,23 @@
 ---
 layout: page
 title: Notes on AI agents, knowledge graphs and scientific discovery
+keywords: AI agents, knowledge graphs, graph machine learning, explainable AI, scientific discovery
 description: Short notes by Bjoern Oest Hansen on AI agents, knowledge graphs, explainable graph machine learning and AI in research.
 permalink: /notes/
 ---
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Blog",
+      "@id": "{{ site.url }}/notes/#blog",
+      "url": "{{ site.url }}/notes/",
+      "name": "Notes by {{ site.data.person.name }}",
+      "description": "Short notes on AI agents, knowledge graphs, explainable graph machine learning and AI in research.",
+      "inLanguage": "en",
+      "isPartOf": { "@id": "{{ site.url }}/#website" },
+      "author": {% include author.json %}
+    }
+    </script>
     <div class="container page-head">
       <p class="page-crumb"><a href="/">Bjoern Oest Hansen</a> / Notes</p>
       <h1>Notes</h1>

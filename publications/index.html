@@ -1,3 +1,7 @@
+---
+layout: null
+keywords: publications, patent, talks, candidate gene discovery, knowledge graphs, gene function prediction, scientific AI
+---
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -7,6 +11,7 @@
   <title>Publications, patent and talks | Bjoern Oest Hansen</title>
   <meta name="description" content="Publications, patent and talks by Bjoern Oest Hansen on candidate gene discovery, knowledge graphs in plant breeding, gene function prediction and scientific AI." />
   <meta name="author" content="Bjoern Oest Hansen" />
+  {% include keywords.html %}
   <meta name="color-scheme" content="light dark" />
   <meta name="theme-color" content="#f6f4ef" media="(prefers-color-scheme: light)" />
   <meta name="theme-color" content="#12151b" media="(prefers-color-scheme: dark)" />
@@ -17,6 +22,9 @@
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://bjoernoest.dk/publications/" />
   <meta property="og:image" content="https://bjoernoest.dk/assets/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Bjoern Oest Hansen, AI leader and knowledge graph expert" />
   <meta name="twitter:card" content="summary_large_image" />
 
   <script type="application/ld+json">
@@ -158,13 +166,7 @@
       "@type": "Person",
       "@id": "https://bjoernoest.dk/#person",
       "name": "Bjoern Oest Hansen",
-      "alternateName": [
-        "Björn Oest Hansen",
-        "Bjørn Øst Hansen",
-        "Bjorn Oest Hansen",
-        "Bjorn Ost Hansen",
-        "Björn Öst Hansen"
-      ],
+      "alternateName": {{ site.data.person.alternate_names | jsonify }},
       "url": "https://bjoernoest.dk/",
       "sameAs": [
         "https://www.linkedin.com/in/bjoernoest",
@@ -348,7 +350,7 @@
   <footer class="footer">
     <div class="container">
       <p>© 2026 <a href="/">Bjoern Oest Hansen</a></p>
-      <p>Also written Björn Oest Hansen, Bjørn Øst Hansen, Bjorn Oest Hansen, Bjorn Ost Hansen and Björn Öst Hansen.</p>
+      <p>{% include name-variants.html %}</p>
     </div>
   </footer>
 </body>

@@ -1,5 +1,6 @@
 ---
 layout: null
+keywords: AI leader, knowledge graph expert, agentic AI, graph analytics, knowledge graphs, GraphRAG, graph neural networks, explainable AI, Neo4j, AI in life science, target discovery, candidate gene discovery, AI leadership, generative AI, large language models, machine learning
 ---
 <!DOCTYPE html>
 <html lang="en">
@@ -7,27 +8,27 @@ layout: null
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
 
-  <title>Bjoern Oest Hansen | AI &amp; Knowledge Graph Leader, Life Sciences</title>
-  <meta name="description" content="Bjoern Oest Hansen is an AI leader and knowledge graph expert in life science, working on agentic AI and graph analytics. He leads the Knowledge Discovery &amp; AI team at KWS." />
+  <title>Bjoern Oest Hansen | AI Leader and Knowledge Graph Expert</title>
+  <meta name="description" content="Bjoern Oest Hansen is an AI leader and knowledge graph expert in life science. Leads the Knowledge Discovery &amp; AI team at KWS; agentic AI and graph analytics." />
   <meta name="author" content="Bjoern Oest Hansen" />
-  <meta name="keywords" content="Bjoern Oest Hansen, Björn Oest Hansen, Bjørn Øst Hansen, Bjorn Oest Hansen, Bjorn Ost Hansen, Björn Öst Hansen, AI leader, knowledge discovery, knowledge graphs, scientific AI, R&D transformation, discovery platforms, candidate gene discovery, generative AI, large language models, machine learning" />
+  {% include keywords.html %}
   <meta name="robots" content="index, follow" />
   <meta name="color-scheme" content="light dark" />
   <meta name="theme-color" content="#f6f4ef" media="(prefers-color-scheme: light)" />
   <meta name="theme-color" content="#12151b" media="(prefers-color-scheme: dark)" />
   <link rel="canonical" href="https://bjoernoest.dk/" />
 
-  <meta property="og:title" content="Bjoern Oest Hansen | AI &amp; Knowledge Graph Leader, Life Sciences" />
+  <meta property="og:title" content="Bjoern Oest Hansen | AI Leader and Knowledge Graph Expert" />
   <meta property="og:description" content="AI leader and knowledge graph expert in life science, working on agentic AI and graph analytics." />
   <meta property="og:type" content="profile" />
   <meta property="og:url" content="https://bjoernoest.dk/" />
   <meta property="og:image" content="https://bjoernoest.dk/assets/og-image.png" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
-  <meta property="og:image:alt" content="Bjoern Oest Hansen, AI & Knowledge Discovery Leader" />
+  <meta property="og:image:alt" content="Bjoern Oest Hansen, AI leader and knowledge graph expert" />
 
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Bjoern Oest Hansen | AI &amp; Knowledge Graph Leader, Life Sciences" />
+  <meta name="twitter:title" content="Bjoern Oest Hansen | AI Leader and Knowledge Graph Expert" />
   <meta name="twitter:description" content="AI leader and knowledge graph expert in life science, working on agentic AI and graph analytics." />
   <meta name="twitter:image" content="https://bjoernoest.dk/assets/og-image.png" />
 
@@ -40,7 +41,7 @@ layout: null
       "@id": "https://bjoernoest.dk/#page",
       "url": "https://bjoernoest.dk/",
       "name": "Bjoern Oest Hansen",
-      "dateModified": "2027-01-01",
+      "dateModified": "2027-01-02",
       "isPartOf": {
         "@id": "https://bjoernoest.dk/#website"
       },
@@ -52,13 +53,10 @@ layout: null
       "@type": "Person",
       "@id": "https://bjoernoest.dk/#person",
       "name": "Bjoern Oest Hansen",
-      "alternateName": [
-        "Björn Oest Hansen",
-        "Bjørn Øst Hansen",
-        "Bjorn Oest Hansen",
-        "Bjorn Ost Hansen",
-        "Björn Öst Hansen"
-      ],
+      "givenName": {{ site.data.person.given_name | jsonify }},
+      "additionalName": {{ site.data.person.additional_name | jsonify }},
+      "familyName": {{ site.data.person.family_name | jsonify }},
+      "alternateName": {{ site.data.person.alternate_names | jsonify }},
       "jobTitle": "Senior Research Lead, Knowledge Discovery & AI",
       "worksFor": {
         "@type": "Organization",
@@ -114,7 +112,12 @@ layout: null
         "Scientific Knowledge Extraction",
         "Plant Breeding",
         "Data Integration",
-        "Gene Function Prediction"
+        "Gene Function Prediction",
+        "GraphRAG",
+        "Neo4j",
+        "Target Discovery",
+        "AI in Life Science",
+        "AI Leadership"
       ],
       "description": "Bjoern Oest Hansen is an AI leader and knowledge graph expert in plant breeding and life science R&D. He leads the Knowledge Discovery & AI team at KWS.",
       "identifier": {
@@ -128,6 +131,7 @@ layout: null
       "@id": "https://bjoernoest.dk/#website",
       "url": "https://bjoernoest.dk/",
       "name": "Bjoern Oest Hansen",
+      "alternateName": {{ site.data.person.alternate_names | jsonify }},
       "inLanguage": "en",
       "publisher": {
         "@id": "https://bjoernoest.dk/#person"
@@ -685,7 +689,7 @@ layout: null
   <footer class="footer">
     <div class="container">
       <p>© 2026 Bjoern Oest Hansen</p>
-      <p>Also written Björn Oest Hansen, Bjørn Øst Hansen, Bjorn Oest Hansen, Bjorn Ost Hansen and Björn Öst Hansen.</p>
+      <p>{% include name-variants.html %}</p>
     </div>
   </footer>
 
